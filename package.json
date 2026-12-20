@@ -1,0 +1,54 @@
+{
+
+  "overrides": {
+
+    "minimatch": "^11.0.8"
+
+  },
+
+  "name": "bookkk-my-showwww",
+
+  "version": "1.0.0",
+
+  "description": "",
+
+  "main": "index.js",
+
+  "scripts": {
+
+    "start": "node server.js",
+
+    "dev": "nodemon server.js"
+
+  },
+
+  "keywords": [],
+
+  "author": "",
+
+  "license": "ISC",
+
+  "type": "module",
+
+  "dependencies": {
+
+    "bcrypt": "^6.0.0",
+
+    "dotenv": "^18.0.10",
+
+    "express": "^5.3.0",
+
+    "jsonwebtoken": "^9.0.3",
+
+    "mongoose": "^9.13.2"
+
+  },
+
+  "devDependencies": {
+
+    "nodemon": "^3.1.14"
+
+  }
+
+}
+
